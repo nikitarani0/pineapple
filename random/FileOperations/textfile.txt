@@ -1,0 +1,2 @@
+Hello Java File Handling!
+This is a text file example.
